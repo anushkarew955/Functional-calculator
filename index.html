@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="Neko.css" />
+</head>
+<body>
+  <main class="calc-shell" aria-label="Pocket Calculator">
+    <div class="screen">
+      <button type="button" class="del-btn" data-action="backspace" title="Backspace" aria-label="Backspace">⌫</button>
+      <div class="display" id="display">0</div>
+    </div>
+
+    <div class="keypad">
+      <button type="button" class="btn btn-fn" data-action="clear">AC</button>
+      <button type="button" class="btn btn-fn" data-action="sign">±</button>
+      <button type="button" class="btn btn-fn" data-action="percent">%</button>
+      <button type="button" class="btn btn-op" data-operator="/">÷</button>
+
+      <button type="button" class="btn" data-digit="7">7</button>
+      <button type="button" class="btn" data-digit="8">8</button>
+      <button type="button" class="btn" data-digit="9">9</button>
+      <button type="button" class="btn btn-op" data-operator="*">×</button>
+
+      <button type="button" class="btn" data-digit="4">4</button>
+      <button type="button" class="btn" data-digit="5">5</button>
+      <button type="button" class="btn" data-digit="6">6</button>
+      <button type="button" class="btn btn-op" data-operator="-">−</button>
+
+      <button type="button" class="btn" data-digit="1">1</button>
+      <button type="button" class="btn" data-digit="2">2</button>
+      <button type="button" class="btn" data-digit="3">3</button>
+      <button type="button" class="btn btn-op" data-operator="+">+</button>
+
+      <button type="button" class="btn btn-zero" data-digit="0">0</button>
+      <button type="button" class="btn" data-action="decimal">.</button>
+      <button type="button" class="btn btn-op" data-action="equals">=</button>
+    </div>
+  </main>
+
+  <script src="Neko.js"></script>
+</body>
+</html>
